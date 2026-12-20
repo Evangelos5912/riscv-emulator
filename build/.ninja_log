@@ -1,0 +1,6 @@
+# ninja log v7
+1	96	1797771061046989288	CMakeFiles/emulator.dir/src/core/bus/bus.cpp.o	20aac57d8c83be99
+1	109	1797771061046810482	CMakeFiles/emulator.dir/src/core/cpu/cpu.cpp.o	9d22a4a4ac6545a1
+1	455	1797771061045981582	CMakeFiles/emulator.dir/src/main.cpp.o	4dd90d4d0db46b78
+2	640	1797771061047221699	CMakeFiles/emulator.dir/src/core/Assembler/Assembler.cpp.o	b7abedab9c84ad09
+640	719	1797771061685763227	emulator	29949e8b74f72c0

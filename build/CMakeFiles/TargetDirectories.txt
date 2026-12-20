@@ -1,0 +1,3 @@
+/home/evangelos/Documents/Programming/C++/RISC-V/build/CMakeFiles/emulator.dir
+/home/evangelos/Documents/Programming/C++/RISC-V/build/CMakeFiles/edit_cache.dir
+/home/evangelos/Documents/Programming/C++/RISC-V/build/CMakeFiles/rebuild_cache.dir
